@@ -1,0 +1,142 @@
+body {
+  background-color: #f1f5f9;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar{
+  background-color: #0f172a;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+}
+
+.logo{
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.nav-links{
+  list-style: none;
+  display: flex;
+  gap :24px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a{
+  background-color: transparent;
+  padding: 0;
+  margin:0;
+  color: #cbd5e1;
+  font-weight: bold;
+}
+
+.nav-links a:hover{
+  background-color: transparent;
+  color: white;
+}
+.page-title{
+  text-align: center;
+  color: #0f172a ;
+  margin-bottom: 32px;
+}
+
+.card {
+  background-color: white;
+  width: 260px;
+  padding: 24px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+h1{
+  margin-bottom: 4px;
+  color:#0f172a
+}
+.container{
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+p{
+  color:#475569;
+  line-height:1.5;
+}
+
+a{
+  display: inline-block;
+  text-decoration: none;
+  background-color: #0f172a;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 6px ;
+  margin-top:12px;
+}
+a:hover{
+  background-color: #2563eb;
+}
+img{
+  width: 100px;
+  height: 100px;
+  border-radius:50%;
+  object-fit: cover;
+  border: 3px solid #2563eb;
+}
+#theme-btn{
+  background-color: #38bdf8;
+  color: #0f172a;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+body.dark{
+  background-color: #0f172a;
+}
+
+body.dark .page-title{
+  color: #f8fafc;
+}
+body.dark .card{
+  background-color: #1e293b;
+}
+body.dark h3{
+  color: #f8fafc;
+}
+body.dark p{
+  color: #cbd5e1;
+}
+.greeting-box {
+  text-align: center;
+  margin-bottom: 32px;
+}
+#name-input{
+  padding: 10px 14px;
+  font-size: 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  width: 240px;
+}
+.tip-box {
+  text-align: center;
+  margin-bottom: 32px;
+}
+#tip-btn {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor:pointer;
+  font-weight: bold;
+}
+#tip-btn:hover {
+  background-color: #1d4ed8;
+}
